@@ -684,6 +684,7 @@ Where to discover new Ruby libraries, projects and trends.
 * [Roadie](https://github.com/Mange/roadie) - Roadie tries to make sending HTML emails a little less painful by inlining stylesheets and rewriting relative URLs for you inside your emails.
 * [Sup](https://github.com/sup-heliotrope/sup) - A curses threads-with-tags style email client.
 * [Truemail](https://truemail-rb.org/truemail-gem) - Configurable framework agnostic plain Ruby email validator/verifier. Verify email via Regex, DNS and SMTP. Be sure that email address valid and exists.
+* [ZeroBounce SDK](https://github.com/zerobounce/zero-bounce-ruby) - Official Ruby client for the ZeroBounce email validation and email finder API.
 
 ## Encryption
 
