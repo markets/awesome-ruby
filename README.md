@@ -670,6 +670,7 @@ Where to discover new Ruby libraries, projects and trends.
 ## Email
 
 * [Ahoy Email](https://github.com/ankane/ahoy_email) - Analytics and tracking for e-mails.
+* [css_inline](https://github.com/Stranger6667/css-inline/tree/master/crates/css-inline-ruby) - Fast CSS inlining for HTML emails.
 * [Gibbon](https://github.com/amro/gibbon) - API wrapper for the Mailchimp e-mail marketing platform.
 * [Incoming](https://github.com/honeybadger-io/incoming) - Incoming! helps you receive email in your Rack apps.
 * [LetterOpener](https://github.com/ryanb/letter_opener) - Preview mail in the browser instead of sending.
