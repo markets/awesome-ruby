@@ -1056,6 +1056,7 @@ Where to discover new Ruby libraries, projects and trends.
 * Gems
   * [Bundler](https://bundler.io) - Manage your application's gem dependencies with less pain.
   * [RubyGems](https://rubygems.org) - Community's gem hosting service.
+  * [DevOps Registry Status MCP](https://github.com/theluckystrike/devops-registry-status-mcp) - Zero-key MCP server for checking live RubyGems and package registry uptime and incidents.
   * [Cloudsmith](https://cloudsmith.io) - A fully managed package management SaaS with support for Rubygems (and many others).
 * Packages and Applications
   * [Berkshelf](https://github.com/berkshelf/berkshelf) - A Chef Cookbook manager.
