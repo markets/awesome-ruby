@@ -1170,6 +1170,7 @@ Where to discover new Ruby libraries, projects and trends.
 * [Feed normalizer](https://github.com/aasmith/feed-normalizer) - Extensible Ruby wrapper for Atom and RSS parsers.
 * [Feedjira](https://github.com/feedjira/feedjira) - A feed fetching and parsing library.
 * [feedparser](https://github.com/rubycocos/feedparser) - A feed parser and normalizer (Atom, RSS, JSON, etc) library.
+* [html2rss](https://github.com/html2rss/html2rss) - Build RSS feeds for any website, automatically or with a few CSS selectors.
 * [Simple rss](https://github.com/cardmagic/simple-rss) - A simple, flexible, extensible, and liberal RSS and Atom reader.
 * [Stringer](https://github.com/stringer-rss/stringer) - A self-hosted, anti-social RSS reader.
 
