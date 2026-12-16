@@ -1056,6 +1056,7 @@ Where to discover new Ruby libraries, projects and trends.
   * [Bundler](https://bundler.io) - Manage your application's gem dependencies with less pain.
   * [RubyGems](https://rubygems.org) - Community's gem hosting service.
   * [Cloudsmith](https://cloudsmith.io) - A fully managed package management SaaS with support for Rubygems (and many others).
+  * [Depot Packages](https://depot.dev/docs/packages/rubygems) - A managed registry for private gems, with a built-in cache for RubyGems.org.
 * Packages and Applications
   * [Berkshelf](https://github.com/berkshelf/berkshelf) - A Chef Cookbook manager.
   * [CocoaPods](https://github.com/CocoaPods/CocoaPods) - The Objective-C dependency manager.
