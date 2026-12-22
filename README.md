@@ -413,6 +413,7 @@ Thanks to all [contributors](https://github.com/markets/awesome-ruby/graphs/cont
 * [forkoff](https://github.com/ahoward/forkoff) - brain-dead simple parallel processing for ruby.
 * [Parallel](https://github.com/grosser/parallel) - Run any code in parallel Processes (> use all CPUs) or Threads (> speedup blocking operations). Best suited for map-reduce or e.g. parallel downloads/uploads.
 * [Polyphony](https://github.com/digital-fabric/polyphony) - Fine-grained concurrency for Ruby.
+* [Solid Objects](https://github.com/cardmagic/solid-objects-ruby) - SQL-backed virtual actors for Rails: competing commands on one record run in order, retried commands do not repeat effects, and per-record reminders live in your existing database.
 
 ## Configuration
 
