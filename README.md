@@ -619,6 +619,7 @@ Thanks to all [contributors](https://github.com/markets/awesome-ruby/graphs/cont
 Where to discover new Ruby libraries, projects and trends.
 
 * [Awesome Ruby @LibHunt](https://ruby.libhunt.com) - Your go-to Ruby Toolbox. The Awesome Ruby collection + ordering by popularity, additional metadata and comparisons.
+* [Browse Awesome](https://browseawesome.com/lists/awesome-ruby/) - Search, filter and sort the GitHub repositories in this list by stars, last update, topic or license.
 * [GitHub Trending](https://github.com/trending?l=ruby) - Find what repositories the GitHub community is most excited about today.
 * [Ruby Bookmarks](https://github.com/dreikanter/ruby-bookmarks) - Ruby and Ruby on Rails bookmarks collection.
 * [RubyDaily](http://rubydaily.org) - Community driven news.
