@@ -190,6 +190,7 @@ Thanks to all [contributors](https://github.com/markets/awesome-ruby/graphs/cont
 * [Crepe](https://github.com/crepe/crepe) - The thin API stack.
 * [EasyTalk](https://github.com/sergiobayona/easy_talk) - Define structured data models with a DSL that generates JSON Schema and ActiveModel validations from a single source of truth.
 * [Grape](http://www.ruby-grape.org) - An opinionated micro-framework for creating REST-like APIs in Ruby.
+* [Graftcode](https://github.com/grft-dev/graftcode) - Cross-language runtime for calling public methods remotely or in-memory across .NET, JVM, Node.js, Python, PHP, and Ruby via generated strongly typed packages.
 * [Her](https://github.com/remi/her) - an ORM that maps REST resources to Ruby objects. Designed to build applications that are powered by a RESTful API instead of a database.
 * [jbuilder](https://github.com/rails/jbuilder) - Create JSON structures via a Builder-style DSL.
 * [jsonapi-rb](http://jsonapi-rb.org) – Efficient and convenient JSON API (de)serialization library.
