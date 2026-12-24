@@ -471,6 +471,7 @@ Thanks to all [contributors](https://github.com/markets/awesome-ruby/graphs/cont
 * [Blockchain Lite](https://github.com/rubycocos/blockchain) - Build your own blockchains with crypto hashes; revolutionize the world with blockchains, blockchains, blockchains one block at a time.
 * [Ciri](https://github.com/ciri-ethereum/ciri) - Ruby implementation of Ethereum.
 * [MoneyTree](https://github.com/GemHQ/money-tree) - A Ruby implementation of Bitcoin HD Wallets (Hierarchical Deterministic) BIP32.
+* [Nanook](https://github.com/lukes/nanook) - Ruby library for the Nano (XNO) cryptocurrency: manage a node and make and receive payments over the Nano RPC protocol.
 * [Peatio](https://github.com/rubykube/peatio) - Most Advanced Cryptocurrency open-source assets exchange.
 
 ## Dashboards
