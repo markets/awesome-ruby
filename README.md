@@ -698,6 +698,7 @@ Where to discover new Ruby libraries, projects and trends.
 * [fry](https://github.com/terlar/fry) - Simple ruby version manager for fish.
 * [gem_home](https://github.com/postmodern/gem_home) - A tool for changing your $GEM_HOME.
 * [rbenv](https://github.com/rbenv/rbenv) - Use rbenv to pick a Ruby version for your application and guarantee that your development environment matches production.
+* [Ruby Support Dates](https://versiondude.net/support/ruby) - Which Ruby versions still get security fixes, with end-of-life dates and the latest patch release.
 * [ruby-build](https://github.com/rbenv/ruby-build) - Compile and install Ruby.
 * [ruby-install](https://github.com/postmodern/ruby-install) - Installs Ruby, JRuby, Rubinius, MagLev or MRuby.
 * [rv](https://rv.dev) - A fast Ruby version and toolchain manager written in Rust.
