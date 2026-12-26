@@ -1487,6 +1487,7 @@ Online tools, services and APIs to simplify development.
 * [Puma](https://github.com/puma/puma) - A modern, concurrent web server for Ruby.
 * [Rack](http://rack.github.io) - A common Ruby web server interface. By itself, it's just a specification and utility library, but all Ruby web servers implement this interface.
 * [Thin](https://github.com/macournoyer/thin) - Tiny, fast & funny HTTP server.
+* [Thruster](https://github.com/basecamp/thruster) - An HTTP/2 proxy for simple production-ready deployments of Rails applications, with automatic TLS, HTTP caching and static file serving.
 * [Unicorn](http://unicorn.bogomips.org) - Rack HTTP server for fast clients and Unix.
 
 ## WebSocket
