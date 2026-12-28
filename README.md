@@ -852,6 +852,7 @@ Where to discover new Ruby libraries, projects and trends.
 * [MiniMagick](https://github.com/minimagick/minimagick) - A ruby wrapper for ImageMagick or GraphicsMagick command line.
 * [Phasion](https://github.com/westonplatter/phashion) - Ruby wrapper around pHash, the perceptual hash library for detecting duplicate multimedia files.
 * [PSD.rb](https://github.com/layervault/psd.rb) - Parse Photoshop files in Ruby with ease.
+* [rails_image_annotation](https://github.com/founden-bot/rails_image_annotation) - Client-side image annotation, arrows, numbered steps, crop, and irreversible redaction for Rails forms and Active Storage.
 * [RMagick](https://github.com/rmagick/rmagick) - RMagick is an interface between Ruby and ImageMagick.
 * [ruby-vips](https://github.com/libvips/ruby-vips) - A binding for the libvips image processing library.
 * [Skeptick](https://github.com/maxim/skeptick) - Skeptick is an all-purpose DSL for building and running ImageMagick commands.
