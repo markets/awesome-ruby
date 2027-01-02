@@ -1407,6 +1407,7 @@ Online tools, services and APIs to simplify development.
 * [Slack Notifier](https://github.com/slack-notifier/slack-notifier) - A simple wrapper for posting to Slack channels.
 * [Slack ruby gem](https://github.com/aki017/slack-ruby-gem) - A Ruby wrapper for the Slack API.
 * [soundcloud-ruby](https://github.com/soundcloud/soundcloud-ruby) - Official SoundCloud API Wrapper for Ruby.
+* [Sumlator](https://github.com/sumlator/sumlator-ruby) - Zero-dependency Ruby client for Sumlator's free Open Web Intelligence API (19.5M+ multi-source website rankings, 9.0M+ deep-crawled web stacks, 50,000+ tracked technologies, bulk CSV, and live security audits).
 * [terjira](https://github.com/keepcosmos/terjira) - A command-line power tool for Jira.
 * [tweetstream](https://github.com/tweetstream/tweetstream) - A simple library for consuming Twitter's Streaming API.
 * [twilio-ruby](https://github.com/twilio/twilio-ruby) - A module for using the Twilio REST API and generating valid TwiML.
